@@ -21,7 +21,7 @@
 ### Acompanhe abaixo alguns dos meus trabalhos 🌙
 
 <a href="https://github.com/Ghostyxseven/IPEBOOK_" target="_blank" rel="noopener noreferrer">
-  <img width="85%" src="./assets/card-ipebook.svg" alt="IpêBook — Plataforma comunitária de livros" />
+  <img width="85%" src="https://raw.githubusercontent.com/clarinhamartins/clarinhamartins/main/assets/card-ipebook.svg?v=3" alt="IpêBook — Plataforma comunitária de livros" />
 </a>
 
 <br/><br/>
