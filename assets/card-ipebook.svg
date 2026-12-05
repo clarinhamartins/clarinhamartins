@@ -112,25 +112,27 @@
   <circle class="petal" cx="732" cy="148" r="4" fill="#F5B718" style="animation-delay:0.7s;"/>
   <ellipse class="petal" cx="592" cy="166" rx="5" ry="3" fill="#2B6334" style="animation-delay:1.5s;"/>
 
-  <g class="float-book" transform="translate(596, 62)">
-    <!-- Book cover shadow -->
-    <rect x="6" y="24" width="108" height="78" rx="6" fill="#7B4A2F"/>
-    <!-- Left page -->
-    <path d="M10 20 C28 11, 48 11, 60 22 L60 94 C48 84, 28 84, 10 94 Z" fill="#FCFAF5" stroke="#3C302A" stroke-width="1.8" stroke-linejoin="round"/>
-    <!-- Right page -->
-    <path d="M110 20 C92 11, 72 11, 60 22 L60 94 C72 84, 92 84, 110 94 Z" fill="#F5EFE8" stroke="#3C302A" stroke-width="1.8" stroke-linejoin="round"/>
-    <!-- Bookmark ribbon in Ouro Antigo -->
-    <path d="M72 22 L72 52 L77 47 L82 52 L82 22 Z" fill="#D97706"/>
-    <!-- Text lines -->
-    <line x1="20" y1="36" x2="49" y2="34" stroke="#2B6334" stroke-width="2.2" stroke-linecap="round"/>
-    <line x1="20" y1="48" x2="49" y2="46" stroke="#8F8478" stroke-width="2" stroke-linecap="round"/>
-    <line x1="20" y1="60" x2="43" y2="58" stroke="#8F8478" stroke-width="2" stroke-linecap="round"/>
-    <line x1="70" y1="62" x2="98" y2="63" stroke="#8F8478" stroke-width="2" stroke-linecap="round"/>
-    <line x1="70" y1="73" x2="92" y2="74" stroke="#8F8478" stroke-width="2" stroke-linecap="round"/>
-    <!-- Ipê flower cluster above book -->
-    <circle cx="60" cy="4" r="5" fill="#F5B718"/>
-    <circle cx="53" cy="9" r="4.5" fill="#F59E0B"/>
-    <circle cx="67" cy="9" r="4.5" fill="#F5B718"/>
-    <circle cx="60" cy="11" r="3" fill="#D97706"/>
+  <g transform="translate(604, 62)">
+    <g class="float-book">
+      <!-- Book cover shadow -->
+      <rect x="6" y="24" width="108" height="78" rx="6" fill="#7B4A2F"/>
+      <!-- Left page -->
+      <path d="M10 20 C28 11, 48 11, 60 22 L60 94 C48 84, 28 84, 10 94 Z" fill="#FCFAF5" stroke="#3C302A" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Right page -->
+      <path d="M110 20 C92 11, 72 11, 60 22 L60 94 C72 84, 92 84, 110 94 Z" fill="#F5EFE8" stroke="#3C302A" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Bookmark ribbon in Ouro Antigo -->
+      <path d="M72 22 L72 52 L77 47 L82 52 L82 22 Z" fill="#D97706"/>
+      <!-- Text lines -->
+      <line x1="20" y1="36" x2="49" y2="34" stroke="#2B6334" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="20" y1="48" x2="49" y2="46" stroke="#8F8478" stroke-width="2" stroke-linecap="round"/>
+      <line x1="20" y1="60" x2="43" y2="58" stroke="#8F8478" stroke-width="2" stroke-linecap="round"/>
+      <line x1="70" y1="62" x2="98" y2="63" stroke="#8F8478" stroke-width="2" stroke-linecap="round"/>
+      <line x1="70" y1="73" x2="92" y2="74" stroke="#8F8478" stroke-width="2" stroke-linecap="round"/>
+      <!-- Ipê flower cluster above book -->
+      <circle cx="60" cy="4" r="5" fill="#F5B718"/>
+      <circle cx="53" cy="9" r="4.5" fill="#F59E0B"/>
+      <circle cx="67" cy="9" r="4.5" fill="#F5B718"/>
+      <circle cx="60" cy="11" r="3" fill="#D97706"/>
+    </g>
   </g>
 </svg>
