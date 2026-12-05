@@ -26,9 +26,9 @@
 
 <br/><br/>
 
-<a href="https://ipebook.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Site_Oficial-ipebook.app-c9a7ff?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Site oficial ipebook.app" /></a>
-<a href="https://github.com/Ghostyxseven/IPEBOOK_" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-IPEBOOK__-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório IPEBOOK_" /></a>
-<a href="https://play.google.com/store/apps/details?id=com.ipebook.app&hl=pt-BR" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Google_Play-Android-3ecf8e?style=for-the-badge&logo=googleplay&logoColor=0d1117" alt="Google Play IpêBook" /></a>
+<a href="https://ipebook.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Site_Oficial-ipebook.app-F5B718?style=for-the-badge&logo=googlechrome&logoColor=3C302A" alt="Site oficial ipebook.app" /></a>
+<a href="https://github.com/Ghostyxseven/IPEBOOK_" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-IPEBOOK__-2B6334?style=for-the-badge&logo=github&logoColor=white" alt="Repositório IPEBOOK_" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.ipebook.app&hl=pt-BR" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Google_Play-Android-1E4E27?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play IpêBook" /></a>
 
 </div>
 
