@@ -1,52 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 155" width="420" height="155" role="img" aria-label="IpêBook">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 225" width="780" height="225" role="img" aria-label="IpêBook — Plataforma comunitária de livros">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#161426"/>
+      <stop offset="55%" stop-color="#141326"/>
+      <stop offset="100%" stop-color="#1e193b"/>
     </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9a7ff"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="bookGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c9a7ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#c9a7ff" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <rect x="1" y="1" width="418" height="153" rx="10" fill="url(#bg)" stroke="#302b63" stroke-width="1.2"/>
+  <style>
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.85); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.5; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.25); }
+    }
+    @keyframes shimmer {
+      0% { opacity: 0.55; }
+      50% { opacity: 1; }
+      100% { opacity: 0.55; }
+    }
+    .float-book { animation: floatSlow 4.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .star { animation: twinkle 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .dot-live { animation: pulseDot 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .bar-glow { animation: shimmer 3.6s ease-in-out infinite; }
+  </style>
 
-  <!-- Repo icon -->
-  <g transform="translate(22, 24)" fill="none" stroke="#c9a7ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H18"/>
-    <path d="M6.5 2H18v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+  <!-- Card frame -->
+  <rect x="1" y="1" width="778" height="223" rx="14" fill="url(#cardBg)" stroke="#302b63" stroke-width="1.4"/>
+  <rect class="bar-glow" x="1" y="1" width="778" height="3.5" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Subtle stars -->
+  <circle class="star" cx="560" cy="36" r="1.8" fill="#c9a7ff" style="animation-delay:0.2s;"/>
+  <circle class="star" cx="725" cy="48" r="2.2" fill="#ffffff" style="animation-delay:0.9s;"/>
+  <circle class="star" cx="615" cy="182" r="1.6" fill="#e8defc" style="animation-delay:1.4s;"/>
+  <circle class="star" cx="742" cy="155" r="1.9" fill="#c9a7ff" style="animation-delay:0.5s;"/>
+
+  <!-- Left content -->
+  <text x="30" y="42" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="22" font-weight="700" fill="#ffffff">
+    IpêBook
+  </text>
+  <text x="128" y="41" font-family="'Fira Code', monospace" font-size="12.5" fill="#9ea7b3">
+    Ghostyxseven/IPEBOOK_
+  </text>
+
+  <!-- Status badge -->
+  <rect x="315" y="23" width="128" height="24" rx="12" fill="#1f1b38" stroke="#4c3f91" stroke-width="1"/>
+  <circle class="dot-live" cx="329" cy="35" r="4" fill="#4ade80"/>
+  <text x="340" y="39" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" font-weight="600" fill="#e8defc">
+    Web &amp; Play Store
+  </text>
+
+  <!-- Description -->
+  <text x="30" y="76" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="14" fill="#e2e8f0">
+    Plataforma comunitária para troca, venda e doação de livros.
+  </text>
+
+  <!-- Feature bullets -->
+  <circle cx="36" cy="106" r="3" fill="#c9a7ff"/>
+  <text x="48" y="110" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#c9d1d9">
+    App Android (Google Play) e Web/PWA em ipebook.app
+  </text>
+
+  <circle cx="36" cy="130" r="3" fill="#a78bfa"/>
+  <text x="48" y="134" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#c9d1d9">
+    Arquitetura MVVM em 7 camadas e Design System acessível (WCAG AA)
+  </text>
+
+  <circle cx="36" cy="154" r="3" fill="#f472b6"/>
+  <text x="48" y="158" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#c9d1d9">
+    2.531 testes automatizados baseados na norma ISO/IEC 25010
+  </text>
+
+  <!-- Tech pills -->
+  <g transform="translate(30, 180)">
+    <rect x="0" y="0" width="94" height="24" rx="12" fill="#1a1830" stroke="#3178c6" stroke-width="1"/>
+    <circle cx="13" cy="12" r="4" fill="#3178c6"/>
+    <text x="23" y="16" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" fill="#dbeafe">TypeScript</text>
+
+    <rect x="104" y="0" width="110" height="24" rx="12" fill="#1a1830" stroke="#61dafb" stroke-width="1"/>
+    <circle cx="117" cy="12" r="4" fill="#61dafb"/>
+    <text x="127" y="16" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" fill="#e0f2fe">React Native</text>
+
+    <rect x="224" y="0" width="68" height="24" rx="12" fill="#1a1830" stroke="#a78bfa" stroke-width="1"/>
+    <circle cx="237" cy="12" r="4" fill="#a78bfa"/>
+    <text x="247" y="16" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" fill="#ede9fe">Expo</text>
+
+    <rect x="302" y="0" width="92" height="24" rx="12" fill="#1a1830" stroke="#3ecf8e" stroke-width="1"/>
+    <circle cx="315" cy="12" r="4" fill="#3ecf8e"/>
+    <text x="325" y="16" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" fill="#d1fae5">Supabase</text>
   </g>
 
-  <text x="48" y="39" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16" font-weight="700" fill="#c9a7ff">
-    IPEBOOK_
-  </text>
-
-  <rect x="318" y="24" width="80" height="20" rx="10" fill="#242042" stroke="#4c3f91" stroke-width="1"/>
-  <text x="358" y="37" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="10.5" font-weight="600" fill="#c9a7ff">
-    Destaque
-  </text>
-
-  <text x="22" y="68" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#c9d1d9">
-    Aplicativo comunitário para compra, venda, troca e
-  </text>
-  <text x="22" y="86" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#c9d1d9">
-    doação de livros próximos a você.
-  </text>
-
-  <!-- Tech stack -->
-  <circle cx="28" cy="126" r="5" fill="#61dafb"/>
-  <text x="39" y="130" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" fill="#9ea7b3">
-    React Native
-  </text>
-
-  <circle cx="132" cy="126" r="5" fill="#a78bfa"/>
-  <text x="143" y="130" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" fill="#9ea7b3">
-    Expo
-  </text>
-
-  <circle cx="195" cy="126" r="5" fill="#f1e05a"/>
-  <text x="206" y="130" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" fill="#9ea7b3">
-    JavaScript
-  </text>
-
-  <text x="396" y="130" text-anchor="end" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11" font-weight="600" fill="#c9a7ff">
-    ipebook.app ↗
-  </text>
+  <!-- Right animated book illustration -->
+  <circle cx="650" cy="112" r="78" fill="url(#bookGlow)"/>
+  <g class="float-book" transform="translate(592, 54)">
+    <!-- Stylized open book -->
+    <path d="M10 26 C28 16, 48 16, 58 28 L58 96 C48 86, 28 86, 10 96 Z" fill="#1f1b38" stroke="#c9a7ff" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M106 26 C88 16, 68 16, 58 28 L58 96 C68 86, 88 86, 106 96 Z" fill="#272148" stroke="#c9a7ff" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Book page lines -->
+    <line x1="20" y1="40" x2="48" y2="38" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+    <line x1="20" y1="52" x2="48" y2="50" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+    <line x1="20" y1="64" x2="44" y2="62" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+    <line x1="68" y1="38" x2="96" y2="40" stroke="#e8defc" stroke-width="2" stroke-linecap="round"/>
+    <line x1="68" y1="50" x2="96" y2="52" stroke="#e8defc" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+    <line x1="68" y1="62" x2="90" y2="64" stroke="#e8defc" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+    <!-- Floating sparkle above book -->
+    <path class="star" d="M58 2 C60 8, 60 8, 66 10 C60 12, 60 12, 58 18 C56 12, 56 12, 50 10 C56 8, 56 8, 58 2 Z" fill="#f472b6"/>
+  </g>
 </svg>

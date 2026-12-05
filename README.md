@@ -20,14 +20,15 @@
 
 ### Acompanhe abaixo alguns dos meus trabalhos 🌙
 
-<a href="https://github.com/Ghostyxseven/IPEBOOK_">
-  <img src="./assets/card-ipebook.svg" alt="IpêBook — IPEBOOK_" />
-</a>
-<a href="https://github.com/clarinhamartins/meu-portfolio">
-  <img src="./assets/card-portfolio.svg" alt="Meu Portfólio — meu-portfolio" />
+<a href="https://github.com/Ghostyxseven/IPEBOOK_" target="_blank" rel="noopener noreferrer">
+  <img width="85%" src="./assets/card-ipebook.svg" alt="IpêBook — Plataforma comunitária de livros" />
 </a>
 
-<p>O <strong>IpêBook</strong> 🌳📚 é um aplicativo comunitário voltado para a compra, venda, troca e doação de livros próximos a você (<a href="https://ipebook.app">ipebook.app</a>), e o <a href="https://mariaclaramartins.vercel.app"><strong>meu-portfolio</strong></a> reúne meus projetos, tecnologias e experiência.</p>
+<br/><br/>
+
+<a href="https://ipebook.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Site_Oficial-ipebook.app-c9a7ff?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Site oficial ipebook.app" /></a>
+<a href="https://github.com/Ghostyxseven/IPEBOOK_" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-IPEBOOK__-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório IPEBOOK_" /></a>
+<a href="https://play.google.com/store/apps/details?id=com.ipebook.app&hl=pt-BR" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Google_Play-Android-3ecf8e?style=for-the-badge&logo=googleplay&logoColor=0d1117" alt="Google Play IpêBook" /></a>
 
 </div>
 
@@ -91,11 +92,11 @@
 
 <div align="center">
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-c9a7ff?style=for-the-badge&logo=vercel&logoColor=0d1117)](https://mariaclaramartins.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-clara-almeida-martins-76667b389)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/clarinhamartins)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/clarinhamartins11)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mariaclaraalmeidamartins06@gmail.com)
+<a href="https://mariaclaramartins.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portf%C3%B3lio-c9a7ff?style=for-the-badge&logo=vercel&logoColor=0d1117" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/maria-clara-almeida-martins-76667b389" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/clarinhamartins" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://instagram.com/clarinhamartins11" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:mariaclaraalmeidamartins06@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
