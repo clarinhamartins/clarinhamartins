@@ -21,12 +21,13 @@
 ### Acompanhe abaixo alguns dos meus trabalhos 🌙
 
 <a href="https://github.com/Ghostyxseven/IPEBOOK_">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ghostyxseven&repo=IPEBOOK_&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=c9a7ff&icon_color=c9a7ff&text_color=c9d1d9" alt="IPEBOOK_" />
+  <img src="./assets/card-ipebook.svg" alt="IpêBook — IPEBOOK_" />
+</a>
+<a href="https://github.com/clarinhamartins/meu-portfolio">
+  <img src="./assets/card-portfolio.svg" alt="Meu Portfólio — meu-portfolio" />
 </a>
 
-<p>O IpêBook🌳📚 é uma plataforma comunitária voltada para a compra, venda, troca e doação de livros. O objetivo do projeto é permitir que as pessoas encontrem livros disponíveis perto de sua localização, compartilhem obras já lidas e promovam a circulação sustentável de livros na comunidade.</p>
-
-*(mais projetos em destaque por vir ✨)*
+<p>O <strong>IpêBook</strong> 🌳📚 é um aplicativo comunitário voltado para a compra, venda, troca e doação de livros próximos a você (<a href="https://ipebook.app">ipebook.app</a>), e o <a href="https://mariaclaramartins.vercel.app"><strong>meu-portfolio</strong></a> reúne meus projetos, tecnologias e experiência.</p>
 
 </div>
 
@@ -56,7 +57,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.vercel.app/?user=clarinhamartins&theme=dark&hide_border=true&background=0d1117&ring=c9a7ff&fire=a78bfa&currStreakLabel=c9a7ff" alt="streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=clarinhamartins&theme=dark&hide_border=true&background=0d1117&ring=c9a7ff&fire=a78bfa&currStreakLabel=c9a7ff" alt="streak" />
 
 </div>
 
@@ -90,8 +91,11 @@
 
 <div align="center">
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-c9a7ff?style=for-the-badge&logo=vercel&logoColor=0d1117)](https://mariaclaramartins.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-clara-almeida-martins-76667b389)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/clarinhamartins)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/clarinhamartins11)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mariaclaraalmeidamartins06@gmail.com)
 
 </div>
 

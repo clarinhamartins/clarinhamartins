@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 155" width="420" height="155" role="img" aria-label="IpêBook">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161426"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="418" height="153" rx="10" fill="url(#bg)" stroke="#302b63" stroke-width="1.2"/>
+
+  <!-- Repo icon -->
+  <g transform="translate(22, 24)" fill="none" stroke="#c9a7ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H18"/>
+    <path d="M6.5 2H18v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+  </g>
+
+  <text x="48" y="39" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16" font-weight="700" fill="#c9a7ff">
+    IPEBOOK_
+  </text>
+
+  <rect x="318" y="24" width="80" height="20" rx="10" fill="#242042" stroke="#4c3f91" stroke-width="1"/>
+  <text x="358" y="37" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="10.5" font-weight="600" fill="#c9a7ff">
+    Destaque
+  </text>
+
+  <text x="22" y="68" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#c9d1d9">
+    Aplicativo comunitário para compra, venda, troca e
+  </text>
+  <text x="22" y="86" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" fill="#c9d1d9">
+    doação de livros próximos a você.
+  </text>
+
+  <!-- Tech stack -->
+  <circle cx="28" cy="126" r="5" fill="#61dafb"/>
+  <text x="39" y="130" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" fill="#9ea7b3">
+    React Native
+  </text>
+
+  <circle cx="132" cy="126" r="5" fill="#a78bfa"/>
+  <text x="143" y="130" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" fill="#9ea7b3">
+    Expo
+  </text>
+
+  <circle cx="195" cy="126" r="5" fill="#f1e05a"/>
+  <text x="206" y="130" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11.5" fill="#9ea7b3">
+    JavaScript
+  </text>
+
+  <text x="396" y="130" text-anchor="end" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11" font-weight="600" fill="#c9a7ff">
+    ipebook.app ↗
+  </text>
+</svg>
